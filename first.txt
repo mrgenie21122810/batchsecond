@@ -1,2 +1,6 @@
 This is text document.
 Some changes
+a = 10
+b = 20
+c =a+b
+print(c)
